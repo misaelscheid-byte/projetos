@@ -14,7 +14,7 @@
   --suave:cubic-bezier(.22,.8,.24,1);
 }
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:#000;scroll-padding-top:4rem}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:#000;scrollbar-width:thin;scrollbar-color:#8c6b52 #000;scroll-padding-top:4rem}
 body{margin:0;font:400 1.125rem/1.5 var(--texto);color:var(--tinta);background:#000;overflow-x:clip;-webkit-font-smoothing:antialiased;text-wrap:pretty}
 h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}
 ul,ol{list-style:none}
