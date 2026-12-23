@@ -1,0 +1,98 @@
+/* Gerado por gerar.py. Para mudar tons e posições, mexa em dados/obras.json e em CENAS, no gerar.py. */
+.t-jararaca,.obra-jararaca{--tom:#cda380}.de-jararaca{--de:#cda380}.para-jararaca{--para:#cda380}
+.t-figueira,.obra-figueira{--tom:#af8464}.de-figueira{--de:#af8464}.para-figueira{--para:#af8464}
+.t-coruja,.obra-coruja{--tom:#846245}.de-coruja{--de:#846245}.para-coruja{--para:#846245}
+.t-bromelia,.obra-bromelia{--tom:#7b4c31}.de-bromelia{--de:#7b4c31}.para-bromelia{--para:#7b4c31}
+.t-baleia,.obra-baleia{--tom:#764632}.de-baleia{--de:#764632}.para-baleia{--para:#764632}
+.t-peixe-espada,.obra-peixe-espada{--tom:#d2aa95}.de-peixe-espada{--de:#d2aa95}.para-peixe-espada{--para:#d2aa95}
+.t-siri,.obra-siri{--tom:#d3b28e}.de-siri{--de:#d3b28e}.para-siri{--para:#d3b28e}
+.t-garca,.obra-garca{--tom:#d9c5be}.de-garca{--de:#d9c5be}.para-garca{--para:#d9c5be}
+.t-polvo,.obra-polvo{--tom:#35221a}.de-polvo{--de:#35221a}.para-polvo{--para:#35221a}
+.t-cavalo-marinho,.obra-cavalo-marinho{--tom:#774b34}.de-cavalo-marinho{--de:#774b34}.para-cavalo-marinho{--para:#774b34}
+.t-mariposa,.obra-mariposa{--tom:#dfcaba}.de-mariposa{--de:#dfcaba}.para-mariposa{--para:#dfcaba}
+.t-pitanga,.obra-pitanga{--tom:#e5d9c9}.de-pitanga{--de:#e5d9c9}.para-pitanga{--para:#e5d9c9}
+.t-tainhas,.obra-tainhas{--tom:#c8a27e}.de-tainhas{--de:#c8a27e}.para-tainhas{--para:#c8a27e}
+.t-retrato,.obra-retrato{--tom:#a07e5a}.de-retrato{--de:#a07e5a}.para-retrato{--para:#a07e5a}
+.t-papel,.obra-papel{--tom:#d8bfa6}.de-papel{--de:#d8bfa6}.para-papel{--para:#d8bfa6}
+.t-tinta,.obra-tinta{--tom:#000000}.de-tinta{--de:#000000}.para-tinta{--para:#000000}
+.cena-jararaca{aspect-ratio:1100/734}.cena-jararaca .pontos{left:31.0%;top:43.4%;width:56.4%;height:25.6%}
+.cena-jararaca .frente img{-webkit-mask-image:url(../img/jararaca-corpo.webp);mask-image:url(../img/jararaca-corpo.webp)}
+.detalhe .t-jararaca .foto,.capa .obra-jararaca .foto{view-transition-name:foto-jararaca}
+.cena-figueira{aspect-ratio:1100/734}.cena-figueira .pontos{left:14.0%;top:22.2%;width:75.9%;height:71.5%}
+.cena-figueira .frente img{-webkit-mask-image:url(../img/figueira-corpo.webp);mask-image:url(../img/figueira-corpo.webp)}
+.detalhe .t-figueira .foto,.capa .obra-figueira .foto{view-transition-name:foto-figueira}
+.cena-coruja{aspect-ratio:900/1126}.cena-coruja .pontos{left:32.6%;top:20.1%;width:35.5%;height:63.6%}
+.cena-coruja .frente img{-webkit-mask-image:url(../img/coruja-corpo.webp);mask-image:url(../img/coruja-corpo.webp)}
+.detalhe .t-coruja .foto,.capa .obra-coruja .foto{view-transition-name:foto-coruja}
+.cena-bromelia{aspect-ratio:900/1350}.cena-bromelia .pontos{left:29.6%;top:20.9%;width:39.0%;height:63.1%}
+.cena-bromelia .frente img{-webkit-mask-image:url(../img/bromelia-corpo.webp);mask-image:url(../img/bromelia-corpo.webp)}
+.detalhe .t-bromelia .foto,.capa .obra-bromelia .foto{view-transition-name:foto-bromelia}
+.cena-baleia{aspect-ratio:1100/734}.cena-baleia .pontos{left:21.6%;top:36.8%;width:68.8%;height:42.0%}
+.cena-baleia .frente img{-webkit-mask-image:url(../img/baleia-corpo.webp);mask-image:url(../img/baleia-corpo.webp)}
+.detalhe .t-baleia .foto,.capa .obra-baleia .foto{view-transition-name:foto-baleia}
+.cena-peixe-espada{aspect-ratio:900/1350}.cena-peixe-espada .pontos{left:42.2%;top:12.8%;width:13.6%;height:83.8%}
+.cena-peixe-espada .frente img{-webkit-mask-image:url(../img/peixe-espada-corpo.webp);mask-image:url(../img/peixe-espada-corpo.webp)}
+.detalhe .t-peixe-espada .foto,.capa .obra-peixe-espada .foto{view-transition-name:foto-peixe-espada}
+.cena-siri{aspect-ratio:1100/734}.cena-siri .pontos{left:33.2%;top:23.3%;width:38.1%;height:55.3%}
+.cena-siri .frente img{-webkit-mask-image:url(../img/siri-corpo.webp);mask-image:url(../img/siri-corpo.webp)}
+.detalhe .t-siri .foto,.capa .obra-siri .foto{view-transition-name:foto-siri}
+.cena-garca{aspect-ratio:900/1126}.cena-garca .pontos{left:13.1%;top:27.5%;width:75.8%;height:65.7%}
+.cena-garca .frente img{-webkit-mask-image:url(../img/garca-corpo.webp);mask-image:url(../img/garca-corpo.webp)}
+.detalhe .t-garca .foto,.capa .obra-garca .foto{view-transition-name:foto-garca}
+.cena-polvo{aspect-ratio:1100/734}.cena-polvo .pontos{left:20.1%;top:17.8%;width:57.8%;height:72.8%}
+.cena-polvo .frente img{-webkit-mask-image:url(../img/polvo-corpo.webp);mask-image:url(../img/polvo-corpo.webp)}
+.detalhe .t-polvo .foto,.capa .obra-polvo .foto{view-transition-name:foto-polvo}
+.cena-cavalo-marinho{aspect-ratio:900/1350}.cena-cavalo-marinho .pontos{left:28.0%;top:27.3%;width:41.3%;height:42.3%}
+.detalhe .t-cavalo-marinho .foto,.capa .obra-cavalo-marinho .foto{view-transition-name:foto-cavalo-marinho}
+.cena-mariposa{aspect-ratio:1100/734}.cena-mariposa .pontos{left:38.0%;top:28.2%;width:45.0%;height:34.7%}
+.cena-mariposa .frente img{-webkit-mask-image:url(../img/mariposa-corpo.webp);mask-image:url(../img/mariposa-corpo.webp)}
+.detalhe .t-mariposa .foto,.capa .obra-mariposa .foto{view-transition-name:foto-mariposa}
+.cena-pitanga{aspect-ratio:1100/734}.cena-pitanga .pontos{left:42.1%;top:29.2%;width:44.0%;height:42.1%}
+.cena-pitanga .frente img{-webkit-mask-image:url(../img/pitanga-corpo.webp);mask-image:url(../img/pitanga-corpo.webp)}
+.detalhe .t-pitanga .foto,.capa .obra-pitanga .foto{view-transition-name:foto-pitanga}
+.cena-tainhas{aspect-ratio:1100/734}.cena-tainhas .pontos{left:33.6%;top:25.6%;width:31.1%;height:47.7%}
+.cena-tainhas .frente img{-webkit-mask-image:url(../img/tainhas-corpo.webp);mask-image:url(../img/tainhas-corpo.webp)}
+.detalhe .t-tainhas .foto,.capa .obra-tainhas .foto{view-transition-name:foto-tainhas}
+.obra-jararaca .cena{width:100vw;margin-left:0;margin-top:-5vw}.obra-jararaca .obra-nome{font-size:23.4vw;font-size:23.4cqw}.obra-jararaca .n1{left:6cqw;top:12.49cqw}@media (min-width:761px){.obra-jararaca .obra-texto{left:7vw;top:45vw;width:27rem}}
+@media (max-width:760px){.obra-jararaca .cena{width:190vw;margin-left:-59vw;margin-top:-6vw}.obra-jararaca .obra-nome{font-size:15.2vw;font-size:15.2cqw}.obra-jararaca .n1{left:33.2cqw;top:17.89cqw}}
+.obra-figueira .cena{width:100vw;margin-left:0;margin-top:4vw}.obra-figueira .obra-nome{font-size:20vw;font-size:20cqw}.obra-figueira .n1{left:6.4cqw;top:-5.53cqw}.obra-figueira .n2{left:62cqw;top:-5.53cqw}@media (min-width:761px){.obra-figueira .obra-texto{left:36vw;top:66vw;width:28rem}}
+@media (max-width:760px){.obra-figueira .cena{width:135vw;margin-left:-17.5vw;margin-top:13vw}.obra-figueira .obra-nome{font-size:13.9vw;font-size:13.9cqw}.obra-figueira .n1{left:15.4cqw;top:-5.15cqw}.obra-figueira .n2{left:59.4cqw;top:-5.15cqw}}
+.obra-coruja .cena{width:min(60vw,118svh);margin-left:38vw;margin-top:0}.obra-coruja .obra-nome{font-size:35.5vw;font-size:35.5cqw}.obra-coruja .n1{left:-59cqw;top:14.01cqw}@media (min-width:761px){.obra-coruja .obra-texto{left:5vw;top:calc(min(60vw,118svh)*.62);width:24rem}}
+@media (max-width:760px){.obra-coruja .cena{width:150vw;margin-left:-25vw;margin-top:14vw}.obra-coruja .obra-nome{font-size:25.2vw;font-size:25.2cqw}.obra-coruja .n1{left:19.4cqw;top:-15.58cqw}}
+.obra-bromelia .cena{width:min(52vw,86svh);margin-left:calc(57vw - min(52vw,86svh)*.52);margin-top:0}.obra-bromelia .obra-nome{font-size:36.5vw;font-size:36.5cqw}.obra-bromelia .n1{left:-38.5cqw;top:16.19cqw}.obra-bromelia .n2{left:66.5cqw;top:16.19cqw}@media (min-width:761px){.obra-bromelia .obra-texto{left:calc(57vw + min(52vw,86svh)*.3);top:calc(min(52vw,86svh)*.82);width:min(19rem,calc(43vw - min(52vw,86svh)*.3 - var(--margem)))}}
+@media (max-width:760px){.obra-bromelia .cena{width:140vw;margin-left:-22vw;margin-top:20vw}.obra-bromelia .obra-nome{font-size:19.6vw;font-size:19.6cqw}.obra-bromelia .n1{left:18.4cqw;top:-12.01cqw}.obra-bromelia .n2{left:59.5cqw;top:-12.01cqw}}
+.obra-baleia .cena{width:100vw;margin-left:0;margin-top:7vw}.obra-baleia .obra-nome{font-size:30vw;font-size:30cqw}.obra-baleia .n1{left:5cqw;top:-6.90cqw}@media (min-width:761px){.obra-baleia .obra-texto{left:60vw;top:60vw;width:min(27rem,calc(40vw - var(--margem)))}}
+@media (max-width:760px){.obra-baleia .cena{width:172vw;margin-left:-40vw;margin-top:16vw}.obra-baleia .obra-nome{font-size:22vw;font-size:22cqw}.obra-baleia .n1{left:25.6cqw;top:-0.57cqw}}
+.obra-peixe-espada .cena{width:min(54vw,88svh);margin-left:calc(50vw - min(54vw,88svh)*.5);margin-top:8vw}.obra-peixe-espada .obra-nome{font-size:30vw;font-size:30cqw}.obra-peixe-espada .n1{left:-37.6cqw;top:0.50cqw}.obra-peixe-espada .n2{left:61.4cqw;top:0.50cqw}@media (min-width:761px){.obra-peixe-espada .obra-texto{left:calc(50vw + min(54vw,88svh)*.51);top:calc(min(54vw,88svh)*.9);width:min(20rem,21vw)}}
+@media (max-width:760px){.obra-peixe-espada .cena{width:130vw;margin-left:-15vw;margin-top:22vw}.obra-peixe-espada .obra-nome{font-size:14.8vw;font-size:14.8cqw}.obra-peixe-espada .n1{left:14.6cqw;top:-10.59cqw}.obra-peixe-espada .n2{left:51.2cqw;top:-10.59cqw}}
+.obra-siri .cena{width:100vw;margin-left:0;margin-top:2vw}.obra-siri .obra-nome{font-size:34vw;font-size:34cqw}.obra-siri .n1{left:5cqw;top:-0.77cqw}@media (min-width:761px){.obra-siri .obra-texto{left:60vw;top:57vw;width:min(27rem,calc(40vw - var(--margem)))}}
+@media (max-width:760px){.obra-siri .cena{width:190vw;margin-left:-46vw;margin-top:8vw}.obra-siri .obra-nome{font-size:23vw;font-size:23cqw}.obra-siri .n1{left:26.6cqw;top:-1.78cqw}}
+.obra-garca .cena{width:min(66vw,112svh);margin-left:calc(50vw - min(66vw,112svh)*.5);margin-top:5vw}.obra-garca .obra-nome{font-size:36vw;font-size:36cqw}.obra-garca .n1{left:-9.6cqw;top:5.10cqw}.obra-garca .n2{left:60.4cqw;top:5.10cqw}@media (min-width:761px){.obra-garca .obra-texto{left:calc(50vw + min(66vw,112svh)*.43);top:calc(min(66vw,112svh)*.86);width:min(21rem,23vw)}}
+@media (max-width:760px){.obra-garca .cena{width:135vw;margin-left:-17.5vw;margin-top:14vw}.obra-garca .obra-nome{font-size:20vw;font-size:20cqw}.obra-garca .n1{left:14.6cqw;top:13.67cqw}.obra-garca .n2{left:61cqw;top:13.67cqw}}
+@media (min-width:761px){
+.ficha-coruja{--n:min(calc((96vw - var(--margem) - var(--w)*0.690)/2.43),38svh)}.ficha-coruja .obra-nome{font-size:var(--n);left:calc(var(--margem) + var(--w) - 96vw)}
+.ficha-bromelia{--n:min(calc((96vw - var(--margem) - var(--w)*0.650)/3.35),38svh)}.ficha-bromelia .obra-nome{font-size:var(--n);left:calc(var(--margem) + var(--w) - 96vw)}
+.ficha-peixe-espada{--n:min(calc((96vw - var(--margem) - var(--w)*0.625)/4.79),38svh)}.ficha-peixe-espada .obra-nome{font-size:var(--n);left:calc(var(--margem) + var(--w) - 96vw)}
+.ficha-garca{--n:min(calc((96vw - var(--margem) - var(--w)*0.640)/2.13),38svh)}.ficha-garca .obra-nome{font-size:var(--n);left:calc(var(--margem) + var(--w) - 96vw)}
+.ficha-cavalo-marinho{--n:min(calc((100vw - var(--margem) - var(--w)*0.950 - 1vw)/2.95),25svh)}.ficha-cavalo-marinho .obra-nome{font-size:var(--n);left:calc(var(--w)*0.950 + 1vw)}
+.ficha-tainhas{--n:min(calc((112vw - var(--margem) - var(--w)*0.630)/2.94),38svh)}.ficha-tainhas .obra-nome{font-size:var(--n);left:calc(var(--margem) + var(--w) - 112vw)}
+.ficha-tainhas .cena{margin-right:-12vw}
+.ficha-jararaca .obra-nome{font-size:25cqw}.ficha-jararaca .n1{left:5cqw;top:3.08cqw}
+.ficha-figueira .obra-nome{font-size:17cqw}.ficha-figueira .n1{left:7.5cqw;top:-4.28cqw}.ficha-figueira .n2{left:63.5cqw;top:-4.28cqw}
+.ficha-figueira .cena{margin-top:1.5vw}
+.ficha-baleia .obra-nome{font-size:28cqw}.ficha-baleia .n1{left:4.5cqw;top:-5.87cqw}
+.ficha-baleia{--w:100vw}
+.ficha-baleia .cena{margin-top:1.5vw}
+.ficha-siri .obra-nome{font-size:30cqw}.ficha-siri .n1{left:4.5cqw;top:-4.00cqw}
+.ficha-polvo .obra-nome{font-size:15.5cqw}.ficha-polvo .n1{left:34.5cqw;top:1.14cqw}
+.ficha-mariposa .obra-nome{font-size:20cqw}.ficha-mariposa .n1{left:3.5cqw;top:-2.13cqw}
+.ficha-pitanga .obra-nome{font-size:22cqw}.ficha-pitanga .n1{left:4cqw;top:-2.97cqw}
+}
+.folha-jararaca{aspect-ratio:1100/607}
+.folha-figueira{aspect-ratio:1100/818}
+.folha-coruja{aspect-ratio:900/1210}
+.folha-bromelia{aspect-ratio:900/1366}
+.folha-baleia{aspect-ratio:1100/724}
+.folha-peixe-espada{aspect-ratio:900/1366}
+.folha-siri{aspect-ratio:1100/818}
+.folha-garca{aspect-ratio:900/1210}
